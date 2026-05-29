@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yash Virulkar — AI Terminal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="mx"></canvas>
+
+<!-- BOOT -->
+<div id="boot"><div id="boot-inner"></div></div>
+
+<!-- TERMINAL -->
+<div id="app">
+  <div class="tbar">
+    <span class="dot dr"></span>
+    <span class="dot dy"></span>
+    <span class="dot dg"></span>
+    <span class="tbar-title">yash@ai-portfolio — zsh — 96×28</span>
+  </div>
+  <div id="out"></div>
+  <div class="irow">
+    <span class="ps1">
+      <span class="u">visitor</span><span class="d">@</span><span class="u">yash</span><span class="d">:</span><span class="h">~</span><span class="ar"> ❯ </span>
+    </span>
+    <input id="inp" autocomplete="off" spellcheck="false" autofocus>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
